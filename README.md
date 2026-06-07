@@ -19,15 +19,13 @@ I am an IT professional and DevOps learner, currently participating in the **#90
 - Python scripting for small projects and utilities  
 
 ## Key Repositories
-- [90-days-of-devops](https://github.com/saket/90-days-of-devops) — daily challenge submissions  
-- [shell-scripts](https://github.com/saket/shell-scripts) — automation scripts with clear documentation  
-- [python-scripts](https://github.com/saket/python-scripts) — beginner to intermediate Python projects  
-- [devops-notes](https://github.com/saket/devops-notes) — cheat sheets, references, and study notes  
+- [90-days-of-devops](https://github.com/SaketAutomates/90DaysOfDevOps/tree/master/2026) — daily challenge submissions  
+- [shell-scripts](https://github.com/SaketAutomates/Saket/edit/main/README.md) — automation scripts with clear documentation 
 
 ## Connect With Me
 I am passionate about **learning in public** and regularly share my progress on LinkedIn under the hashtag **#DevOpsKaJosh**.  
-- 📫 [LinkedIn](https://linkedin.com/in/yourprofile)  
-- 📧 youremail@example.com  
+- 📫 [LinkedIn](https://www.linkedin.com/in/saket-b-wathore/)  
+- 📧 swathore5@gmail.com
 
 ---
 
